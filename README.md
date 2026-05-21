@@ -15,7 +15,7 @@ En recherche active d'alternance, j'ai rencontré un problème : celui de garder
 
 1. Clonez le dépôt
 ```bash
-git clone https://github.com/pistak02/dashboard-candidatures.git
+git clone https://github.com/mohasgs/dashboard-candidatures.git
 cd dashboard-candidatures
 ```
 
