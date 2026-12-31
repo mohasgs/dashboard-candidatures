@@ -12,7 +12,7 @@ RUN apk --no-cache update && apk --no-cache add bash git npm shadow curl postgre
     php composer-setup.php --install-dir=/usr/local/bin --filename=composer && \
     php -r "unlink('composer-setup.php');" && \
     curl -sS https://get.symfony.com/cli/installer | bash && \
-    mv /root/.symfony*/bin/symfony /usr/local/bin/symfony && \
+    mv /root/.config/symfony-cli/bin/symfony /usr/local/bin/symfony && \
     echo "UID_MAX 9223372036854775807" > /etc/login.defs && \
     /usr/sbin/useradd -m -s /bin/sh -u "$UID" $USERNAME
 
