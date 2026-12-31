@@ -1,6 +1,6 @@
 # Dashboard de candidatures
 
-En recherche active d'alternance, j'ai rencontré un problème : celui de garder un suivi sur toutes les offres auxquelles je postulais. J'ai donc décidé de construire une solution, qui me permettra par le même occasion de monter en compétences (premier projet utilisant React).
+Applyo permet de suivre ses candidatures : entreprise, poste, statut, lien de l'offre et notes. Je l'ai créé en juin 2025, pendant ma recherche d'alternance, parce que je m'y perdais dans mes candidatures. C'était aussi mon premier projet avec React.
 
 ## Technos 
 - Symfony
@@ -39,8 +39,6 @@ docker compose up --build
 - Le serveur Symfony tourne en mode développement sur le port 8000 (redirigé en 8082 dans le docker-compose)
 - Le frontend React utilise react-scripts et tourne sur le port 3000 (redirigé en 8081)
 
-## Déploiement/Mise en prod
-J'ai essayé de mettre l'application en production (en utilisant Railway, Heroku, Supabase...) mais je n'ai pas réussi à finaliser un déploiement stable pour le moment. L'application fonctionne parfaitement en environnement Docker Compose, mais un déploiement en production nécessite encore quelques ajustements. Je prévois de revenir sur ce sujet prochainement pour améliorer la robustesse et la sécurité en prod.
 
 ### Mémo
 

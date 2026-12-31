@@ -7,20 +7,19 @@ function About(){
             <Title>À propos</Title>
             <div className='content-about'>
                 <div>
-                    <p>J'ai développé cette app pour perfectionner mes compétences en React et Symfony, 
-                        tout en répondant à un besoin réel que j'avais : celui de pouvoir gérer mes candidatures.
-                        J'ai volontairement omis l'authentification pour faciliter aux potentiels la possibilté de
-                        tester mon app (je l'ai déjà mise en place avec Symfony ou Django sur d'autres projets académiques.)
+                    <p>J'ai développé pour répondre à un besoin que j'avais : suivre mes candidatures au même endroit. 
+                        C'était aussi l'occasion de progresser en React et en Symfony. Il n'y a volontairement pas de connexion, 
+                        pour que chacun puisse tester l'application directement.
                     </p>
                     <p>
-                        Je suis étudiant en master informatique à l'Université d'Orléans, et donc à la recherche d'une alternance en développement informatique/systèmes d'informations 
-                        en région Centre à partir de septembre 2025 pour une durée de 24 mois.
+                        Je suis étudiant en Master 2 MIAGE à l'Université d'Orléans, et je recherche un stage de 6 mois en développement, 
+                        d'avril à septembre 2027.
                     </p>
                 </div>
                 <div className="stack">
                     <span className="data-stack">Frontend : React</span>
                     <span className="data-stack">Backend : Symfony API</span>
-                    <span className="data-stack">BDD : MySQL</span>
+                    <span className="data-stack">BDD : PostgreSQL</span>
                 </div>
                 <div className='github'>
                     Code source
