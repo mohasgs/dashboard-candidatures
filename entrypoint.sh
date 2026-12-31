@@ -21,4 +21,4 @@ echo "Loading des fixtures..."
 symfony console doctrine:fixtures:load --no-interaction
 
 echo "Démarrage du serveur Symfony..."
-exec php -S 0.0.0.0:8000 -t public
+exec php -S 0.0.0.0:8000 -t public public/index.php

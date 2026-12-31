@@ -4,11 +4,12 @@
     justify-content: flex-start;
     align-items: center;
     position: sticky;
-    width: 300px;
+    width: 250px;
     top: 0;
-    height: 35vh;
+    height: 100vh;
     padding: 32px 16px;
-    background-color: #fafafa;
+    background-color: white;
+    border-right: 1px solid #e6e8e6;
 
     animation: slideInLeft 0.5s ease-out forwards;
 }
@@ -21,7 +22,7 @@
 .sections {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 6px;
     align-items: flex-start;
     width: 100%;
 
@@ -29,24 +30,25 @@
 
 .dashboard, .nvl-cand, .about {
     display: flex;
-    justify-content: left;
     align-items: center;
-    gap: 24px;
-    width: 95%;
-    height: 48px;
-    padding: 18px 20px;
-    transition: all 0.3s ease;
+    gap: 14px;
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: background-color 0.2s ease;
 }
 
-.dashboard:hover, .nvl-cand:hover, .about:hover ,.dashboard.active, .nvl-cand.active, .about.active{
-    border-radius: 12px;
-    padding: 0.75rem 1rem;
-    background: linear-gradient(white, white) padding-box,
-                linear-gradient(45deg, #68A16F, #B0CEA1) border-box;
-    border: 1px solid transparent;
-    color: #80c799;
-    
-} 
+.dashboard:hover, .nvl-cand:hover, .about:hover {
+    background-color: #f3f7f3;
+}
+
+.dashboard.active, .nvl-cand.active, .about.active {
+    background-color: #e4efe5;
+    color: #35693d;
+    font-weight: 600;
+}
 
 .home, .plus, .interrogation {
     height: 24px;
@@ -58,7 +60,7 @@
 }
 
 .nvl-cand:hover .plus, .nvl-cand.active .plus {
-    fill: #80c799;
+    fill: #35693d;
 }
 
 .home {
@@ -68,8 +70,8 @@
     stroke-linecap: round;
 }
 
-.dashboard:hover .home , .about:hover .interrogation, .about.active .interrogation {
-    stroke: #80c799;
+.dashboard:hover .home, .dashboard.active .home, .about:hover .interrogation, .about.active .interrogation {
+    stroke: #35693d;
 }
 
 .interrogation {

@@ -1,31 +1,68 @@
 .liste-candidatures {
-    padding: 24px;
+    padding: 8px 24px 24px;
 }
 
 .candidatures {
-    border: 1px solid #e0e0e0;
-    border-radius: 20px;
-    padding: 0px;
+    background-color: white;
+    border: 1px solid #e6e8e6;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
+/* Mêmes colonnes pour l'en-tête et les lignes, sinon les titres se décalent */
 .titres-sections,
 .candidature-simplifiee {
     display: grid;
-    grid-template-columns: 2fr 2fr 1fr 0.29fr;
-    padding: 20px 10px 20px 18px;
+    grid-template-columns: 2fr 2fr 140px 100px;
+    column-gap: 24px;
+    padding: 12px 24px;
     align-items: center;
-    border-bottom: 1px solid #e0e0e0;
+    border-bottom: 1px solid #eef0ee;
 }
 
-.titres-sections {   
-    background-color: #f5f5f5;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
+.titres-sections {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
+    color: #6b756c;
+}
+
+.titres-sections .titre:last-child {
+    text-align: center;
 }
 
 .candidature-simplifiee:last-child {
-    border: none;
+    border-bottom: none;
+    border-radius: 0 0 14px 14px;
 }
 
+.candidatures .candidature-simplifiee {
+    transition: background-color 0.2s ease;
+}
 
+.candidatures .candidature-simplifiee:hover {
+    background-color: #f6faf6;
+}
+
+/* Sur téléphone : entreprise, poste, puis statut et actions sur la même ligne */
+@media screen and (max-width: 768px) {
+    .liste-candidatures {
+        padding: 0;
+    }
+
+    .titres-sections {
+        display: none;
+    }
+
+    .candidature-simplifiee {
+        grid-template-columns: 1fr auto;
+        gap: 8px 12px;
+        padding: 16px;
+    }
+
+    .candidature-simplifiee .entreprise,
+    .candidature-simplifiee .poste {
+        grid-column: 1 / -1;
+    }
+}

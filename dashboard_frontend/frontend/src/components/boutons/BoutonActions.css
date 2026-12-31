@@ -1,8 +1,8 @@
 .btn-actions-container {
     position: relative;
     display: flex;
-    width: 90px;
-    height: 60px;
+    width: 100px;
+    height: 40px;
     justify-content: center;
     align-items: center;
 
@@ -10,15 +10,16 @@
 .btn-actions {
     width: 36px;
     height: 36px;
-    fill: #B0CEA1;
-    stroke-linecap:round;
-    stroke-linejoin:round;
-    stroke-width:1.5px;
-    border: 1px solid #e0e0e0;
-    border-radius: 6px;
-    padding: 7px;
-    cursor: pointer;
-    background-color: #68A16F;
+    padding: 9px;
+    fill: #6b756c;
+    background-color: transparent;
+    border-radius: 8px;
+}
+
+.btn-actions:hover {
+    background-color: #e4efe5;
+    fill: #4f8757;
+    transform: none;
 }
 
 .menu-btn {
@@ -28,8 +29,7 @@
     transform: translate(-50%, -50%);
     width: 30px;
     height: 30px;
-    background: white;
-    border-radius: 9px;
+    border-radius: 8px;
     opacity: 0;
     transition: all 0.4s ease;
 }
@@ -65,4 +65,20 @@
 .menu-btns.ouvert {
     stroke-width: 1.5;
     stroke: #333;
+}
+
+.menu-btn:hover {
+    background-color: #e4efe5;
+}
+
+.btn-supprimer:hover {
+    background-color: #fdeaea;
+    stroke: #b3261e;
+}
+
+.menu-btn svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+    padding: 5px;
 }
